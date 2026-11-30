@@ -14,6 +14,6 @@ I studied physical education and work in operations at a medical-device startup.
 | My Sleep | 본잠·낮잠 구분 없이 24시간 수면 기록, 깬 날짜 기준 하루 합계 | [Live](https://jonghun9982-crypto.github.io/my-sleep/) · [Repo](https://github.com/jonghun9982-crypto/my-sleep) |
 | Smokes | 흡연 기록·분석·예측 | [Live](https://jonghun9982-crypto.github.io/smokes/) · [Repo](https://github.com/jonghun9982-crypto/smokes) |
 | HeartTrack | 물 섭취·운동 기록 | [Live](https://jonghun9982-crypto.github.io/hearttrack/) · [Repo](https://github.com/jonghun9982-crypto/hearttrack) |
-| 생각통장 | 통장 거래내역을 내 말로 정리하는 시안 | [Live](https://jonghun9982-crypto.github.io/ledger-mockup/) · [Repo](https://github.com/jonghun9982-crypto/ledger-mockup) |
+| 통장 번역기 | 통장 거래내역을 내 말로 정리하는 시안 | [Live](https://jonghun9982-crypto.github.io/ledger-mockup/) · [Repo](https://github.com/jonghun9982-crypto/ledger-mockup) |
 | 공간도 | 사무실 배치도 | [Live](https://jonghun9982-crypto.github.io/gonggando/) · [Repo](https://github.com/jonghun9982-crypto/gonggando) |
 | 자금 런웨이 (데모) | 현금 흐름·런웨이 예측 (예시 데이터) | [Live](https://jonghun9982-crypto.github.io/runway-sample/) · [Repo](https://github.com/jonghun9982-crypto/runway-sample) |

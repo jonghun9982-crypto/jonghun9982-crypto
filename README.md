@@ -15,5 +15,6 @@ I studied physical education and work in operations at a medical-device startup.
 | Smokes | 흡연 기록·분석·예측 | [Live](https://jonghun9982-crypto.github.io/smokes/) · [Repo](https://github.com/jonghun9982-crypto/smokes) |
 | HeartTrack | 물 섭취·운동 기록 | [Live](https://jonghun9982-crypto.github.io/hearttrack/) · [Repo](https://github.com/jonghun9982-crypto/hearttrack) |
 | 통장 번역기 | 통장 거래내역을 내 말로 정리하는 시안 | [Live](https://jonghun9982-crypto.github.io/ledger-mockup/) · [Repo](https://github.com/jonghun9982-crypto/ledger-mockup) |
+| Work Reporter | 프로젝트별 업무 진행률 기록 · 주간/월간 집계 · Word(.docx) 보고서 출력 | [Live](https://jonghun9982-crypto.github.io/work-reporter/) · [Repo](https://github.com/jonghun9982-crypto/work-reporter) |
 | 공간도 | 사무실 배치도 | [Live](https://jonghun9982-crypto.github.io/gonggando/) · [Repo](https://github.com/jonghun9982-crypto/gonggando) |
 | 자금 런웨이 (데모) | 현금 흐름·런웨이 예측 (예시 데이터) | [Live](https://jonghun9982-crypto.github.io/runway-sample/) · [Repo](https://github.com/jonghun9982-crypto/runway-sample) |

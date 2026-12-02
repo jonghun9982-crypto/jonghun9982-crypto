@@ -2,7 +2,7 @@
 
 체육학을 전공하고, 의료기기 스타트업 경영지원팀에서 일하고 있습니다. 헬스케어 및 AI 사업·서비스 기획을 지망하며, 일하면서 생긴 불편을 **AI/LLM과 함께 기획·프로토타이핑**해 웹앱으로 풀어 봅니다. 직접 코딩을 배운 개발자는 아닙니다.
 
-I studied physical education and work in operations at a medical-device startup. I hope to plan healthcare & AI services or Business, and I prototype web apps with AI/LLMs from problems I meet at work. I am not a software engineer by training.
+I studied physical education and work in operations at a medical-device startup. I hope to plan healthcare business & AI services, and I prototype web apps with AI/LLMs from problems I meet at work. I am not a software engineer by training.
 
 **포트폴리오 / Portfolio:** [노션 포트폴리오](https://adaptive-pheasant-c86.notion.site/41e2c0adac0a81d3b52ffc96b3976dca)
 
